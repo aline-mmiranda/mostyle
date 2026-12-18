@@ -100,7 +100,7 @@
     "nome": "Oversized Nike Just Do It",
     "preco": 89.9,
     "categoria": "oversized",
-    "tamanho": ["M", "G"],
+    "tamanho": ["G"],
     "imagens": [
       "img/oversized/oversized-just-do-it.webp",
       "img/oversized/oversized-just-do-it-back.webp"
@@ -581,22 +581,11 @@
     ]
   },
   {
-    "id": 56,
-    "nome": "Adidas Importada",
-    "preco": 169.9,
-    "categoria": "oversized",
-    "tamanho": ["GG"],
-    "imagens": [
-      "img/oversized/adidas-importada-red.webp",
-      "img/oversized/adidas-importada-red-details.webp"
-    ]
-  },
-  {
     "id": 57,
     "nome": "Bermuda Aveludada",
     "preco": 119.9,
     "categoria": "bermudas",
-    "tamanho": ["M", "G", "GG"],
+    "tamanho": ["G"],
     "imagens": [
       "img/bermuda/bermuda-aveludada.webp",
       "img/bermuda/bermuda-aveludada-black-details.webp",
@@ -759,14 +748,6 @@
     "imagens": ["img/regata/regata-michael.webp"]
   },
   {
-    "id": 74,
-    "nome": "Regata",
-    "preco": 89.9,
-    "categoria": "regatas",
-    "tamanho": ["G"],
-    "imagens": ["img/regata/regata-casa-blanca-black.webp"]
-  },
-  {
     "id": 75,
     "nome": "Regata",
     "preco": 89.9,
@@ -778,108 +759,100 @@
     "id": 76,
     "nome": "Adidas Malha Chinesa",
     "preco": 99.9,
-    "categoria": "oversized",
+    "categoria": "malha pima",
     "tamanho": ["GG"],
     "imagens": [
-      "img/oversized/adidas-malha-chinesa.webp",
-      "img/oversized/adidas-malha-chinesa-details.webp"
+      "img/malha-pima/adidas-malha-chinesa.webp",
+      "img/malha-pima/adidas-malha-chinesa-details.webp"
     ]
   },
   {
     "id": 77,
     "nome": "Nike Malha Chinesa",
     "preco": 99.9,
-    "categoria": "oversized",
+    "categoria": "malha pima",
     "tamanho": ["G"],
     "imagens": [
-      "img/oversized/nike-malha-chinesa.webp",
-      "img/oversized/nike-malha-chinesa-back.webp"
+      "img/malha-pima/nike-malha-chinesa.webp",
+      "img/malha-pima/nike-malha-chinesa-back.webp"
     ]
   },
   {
     "id": 78,
     "nome": "Casa Blanca",
     "preco": 145.9,
-    "categoria": "oversized",
+    "categoria": "malha chinesa",
     "tamanho": ["GG"],
-    "imagens": ["img/oversized/casa-blanca-white-lisa-back.webp"]
-  },
-  {
-    "id": 79,
-    "nome": "Casa Blanca Lisa",
-    "preco": 145.9,
-    "categoria": "oversized",
-    "tamanho": ["G"],
-    "imagens": ["img/oversized/casa-blanca-white-lisa.webp"]
+    "imagens": ["img/malha-chinesa/casa-blanca-white-lisa-back.webp"]
   },
   {
     "id": 80,
     "nome": "Diesel Importada",
     "preco": 145.9,
-    "categoria": "oversized",
+    "categoria": "malha chinesa",
     "tamanho": ["G"],
-    "imagens": ["img/oversized/diesel-importada.webp"]
+    "imagens": ["img/malha-chinesa/diesel-importada.webp"]
   },
   {
     "id": 81,
     "nome": "Casa Blanca",
     "preco": 145.9,
-    "categoria": "oversized",
+    "categoria": "malha chinesa",
     "tamanho": ["G"],
-    "imagens": ["img/oversized/casa-blanca-white.webp"]
+    "imagens": ["img/malha-chinesa/casa-blanca-white.webp"]
   },
   {
     "id": 82,
     "nome": "Casa Blanca",
     "preco": 145.9,
-    "categoria": "oversized",
+    "categoria": "malha chinesa",
     "tamanho": ["M", "GG"],
-    "imagens": ["img/oversized/casa-blanca-black.webp"]
+    "imagens": ["img/malha-chinesa/casa-blanca-black.webp"]
   },
   {
     "id": 83,
     "nome": "Casa Blanca",
     "preco": 145.9,
-    "categoria": "oversized",
+    "categoria": "malha chinesa",
     "tamanho": ["GG"],
     "imagens": [
-      "img/oversized/casa-blanca-black-2.webp",
-      "img/oversized/casa-blanca-black-2-back.webp",
-      "img/oversized/casa-blanca-black-2-back-details.webp"
+      "img/malha-chinesa/casa-blanca-black-2.webp",
+      "img/malha-chinesa/casa-blanca-black-2-back.webp",
+      "img/malha-chinesa/casa-blanca-black-2-back-details.webp"
     ]
   },
   {
     "id": 84,
     "nome": "Nike SB",
     "preco": 99.9,
-    "categoria": "oversized",
+    "categoria": "malha pima",
     "tamanho": ["G"],
     "imagens": [
-      "img/oversized/nike-sb-details.webp",
-      "img/oversized/nike-sb-back.webp",
-      "img/oversized/nike-sb-back-2.webp"
+      "img/malha-pima/nike-sb-details.webp",
+      "img/malha-pima/nike-sb-back.webp",
+      "img/malha-pima/nike-sb-back-2.webp"
     ]
   },
   {
     "id": 85,
     "nome": "Casa Blanca",
     "preco": 99.9,
-    "categoria": "oversized",
+    "categoria": "malha chinesa",
     "tamanho": ["P"],
     "imagens": [
-      "img/oversized/casa-blanca-maison.webp",
-      "img/oversized/casa-blanca-maison-2.webp"
+      "img/malha-chinesa/casa-blanca-maison.webp",
+      "img/malha-chinesa/casa-blanca-maison-2.webp"
     ]
   },
   {
     "id": 86,
     "nome": "Adidas Malha Chinesa",
     "preco": 99.9,
-    "categoria": "oversized",
+    "categoria": "malha pima",
     "tamanho": ["M", "G"],
     "imagens": [
-      "img/oversized/adidas-malha-chinesa-black.webp",
-      "img/oversized/adidas-malha-chinesa-black-details.webp"
+      "img/malha-pima/adidas-malha-chinesa-black.webp",
+      "img/malha-pima/adidas-malha-chinesa-black-details.webp"
     ]
   },
   {
