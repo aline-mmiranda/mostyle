@@ -1,0 +1,960 @@
+[
+  {
+    "id": 1,
+    "nome": "Oversized Los Angeles",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["P"],
+    "imagens": ["img/oversized/oversized-los-angeles.webp"]
+  },
+  {
+    "id": 2,
+    "nome": "Oversized The North Face",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/oversized-the-north-face-square-black.webp",
+      "img/oversized/oversized-the-north-face-square-black-back.webp",
+      "img/oversized/oversized-the-north-face-square-black-back-details.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Oversized Nike Basketball",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "GG"],
+    "imagens": [
+      "img/oversized/oversized-nike-basketball.webp",
+      "img/oversized/oversized-nike-basketball-details.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Oversized Casa Blanca",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/oversized-casa-blanca-stamp.webp",
+      "img/oversized/oversized-casa-blanca-stamp-back.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Oversized Hellstars",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/oversized-hellstars.webp",
+      "img/oversized/oversized-hellstars-details.webp",
+      "img/oversized/oversized-hellstars-details-2.webp",
+      "img/oversized/oversized-hellstars-back.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Oversized Hellstars",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/oversized/oversized-hellstars-white.webp",
+      "img/oversized/oversized-hellstars-white-back.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Oversized Adidas Bordado",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/oversized/oversized-adidas-bordado.webp",
+      "img/oversized/oversized-adidas-bordado-details.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Oversized Adidas",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/oversized-adidas-logo.webp",
+      "img/oversized/oversized-adidas-logo-back.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Oversized Adidas Athletic",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": ["img/oversized/oversized-adidas-athletic.webp"]
+  },
+  {
+    "id": 10,
+    "nome": "Oversized Nike Just Do It",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/oversized/oversized-just-do-it.webp",
+      "img/oversized/oversized-just-do-it-back.webp"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Oversized Adidas",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/oversized-adidas-logo-white.webp",
+      "img/oversized/oversized-adidas-logo-white-back.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Oversized Nike Just Do It",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": ["img/oversized/oversized-nike-just-do-it.webp"]
+  },
+  {
+    "id": 13,
+    "nome": "Oversized Chrome",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G", "GG"],
+    "imagens": [
+      "img/oversized/oversized-chrome.webp",
+      "img/oversized/oversized-chrome-back.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Oversized Adidas",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": ["img/oversized/oversized-adidas-bordado-black.webp"]
+  },
+  {
+    "id": 15,
+    "nome": "Oversized The North Face",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-the-north-face-black.webp",
+      "img/oversized/oversized-the-north-face-black-back.webp"
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Oversized The North Face",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/oversized-the-north-face-white.webp",
+      "img/oversized/oversized-the-north-face-white-back.webp"
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Oversized Adidas",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-adidas-logo-small-white.webp",
+      "img/oversized/oversized-adidas-logo-small-white-details.webp"
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Oversized Casa Blanca",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-casa-blanca-white.webp",
+      "img/oversized/oversized-casa-blanca-white-back.webp"
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Adidas Athletic",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/adidas-athletic.webp",
+      "img/oversized/adidas-athletic-details.webp"
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Oversized New Era",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": [
+      "img/oversized/oversized-new-era.webp",
+      "img/oversized/oversized-new-era-details.webp",
+      "img/oversized/oversized-new-era-back.webp"
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Oversized The North Face",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-the-north-face-square-white.webp",
+      "img/oversized/oversized-the-north-face-square-white-back.webp"
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Oversized Casa Blanca",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-casa-blanca-stamp-white.webp",
+      "img/oversized/oversized-casa-blanca-stamp-white-back.webp"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Oversized Moncler",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-moncler.webp",
+      "img/oversized/oversized-moncler-back.webp",
+      "img/oversized/oversized-moncler-back-details.webp"
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Adidas Athletic",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/adidas-athletic-2.webp",
+      "img/oversized/adidas-athletic-2-details.webp",
+      "img/oversized/adidas-athletic-2-details-2.webp"
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Oversized Moncler",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/oversized-moncler-simbol.webp",
+      "img/oversized/oversized-moncler-simbol-back.webp"
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Oversized Jordan x Bryant",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": [
+      "img/oversized/oversized-jordanx-bryant.webp",
+      "img/oversized/oversized-jordanx-bryant-details.webp"
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Oversized Basquete",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/oversized-basquete-sneakers.webp"]
+  },
+  {
+    "id": 28,
+    "nome": "Oversized Lakers",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-lakers.webp",
+      "img/oversized/oversized-lakers-details.webp"
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Oversized Basquete",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": ["img/oversized/oversized-basquete.webp"]
+  },
+  {
+    "id": 30,
+    "nome": "Oversized",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": [
+      "img/oversized/oversized-michael.webp",
+      "img/oversized/oversized-michael-back.webp"
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Oversized Jordan",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-jordan.webp",
+      "img/oversized/oversized-jordan-details.webp"
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Oversized Lakers",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "GG"],
+    "imagens": [
+      "img/oversized/oversized-lakers-player.webp",
+      "img/oversized/oversized-lakers-player-details.webp"
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Oversized",
+    "preco": 119.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/oversized/oversized-basquete-sneakers-white.webp",
+      "img/oversized/oversized-basquete-sneakers-white-back.webp"
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Oversized Adidas Importada",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": ["img/oversized/oversized-adidas-importada-3.webp"]
+  },
+  {
+    "id": 35,
+    "nome": "Adidas Willy Chavarria",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/adidas-willy-chavarria.webp"]
+  },
+  {
+    "id": 36,
+    "nome": "Oversized Balenciaga Alto Relevo",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/oversized/oversized-balenciaga-alto-relevo.webp",
+      "img/oversized/oversized-balenciaga-alto-relevo-back.webp"
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Balenciaga",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/oversized-balenciaga.webp",
+      "img/oversized/oversized-balenciaga-back.webp"
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Chicago Essentials",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": [
+      "img/oversized/chicago-essentials.webp",
+      "img/oversized/chicago-essentials-details.webp",
+      "img/oversized/chicago-essentials-back.webp"
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Adidas Willy Chavarria",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/adidas-willy-chavarria-blue.webp",
+      "img/oversized/adidas-willy-chavarria-blue-back.webp"
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Oversized Chrome",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": [
+      "img/oversized/oversized-chrome-red.webp",
+      "img/oversized/oversized-chrome-red-details.webp",
+      "img/oversized/oversized-chrome-red-back.webp"
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Oversized Nike",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/oversized-nike.webp",
+      "img/oversized/oversized-nike-details.webp"
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Nike Bordado",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "GG"],
+    "imagens": [
+      "img/oversized/nike-bordado.webp",
+      "img/oversized/nike-bordado-details.webp"
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Nike Nocta",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/nike-nocta.webp"]
+  },
+  {
+    "id": 44,
+    "nome": "Nike Jordan",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/nike-jordan.webp",
+      "img/oversized/nike-jordan-details.webp"
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "Nocta",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/nocta.webp",
+      "img/oversized/nocta-back.webp",
+      "img/oversized/nocta-back-2.webp"
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "Nocta",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/nocta-purple.webp",
+      "img/oversized/nocta-purple-back.webp"
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "Moletom Casa Blanca",
+    "preco": 129.9,
+    "categoria": "moletom",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/moletom/moletom-casa-blanca.webp",
+      "img/moletom/moletom-casa-blanca-back-details.webp"
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "Moletom Casa Blanca",
+    "preco": 129.9,
+    "categoria": "moletom",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/moletom/moletom-casa-blanca-2.webp",
+      "img/moletom/moletom-casa-blanca-2-back.webp"
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "Moletom Nike Air",
+    "preco": 129.9,
+    "categoria": "moletom",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/moletom/moletom-nike-air.webp",
+      "img/moletom/moletom-nike-air-details.webp",
+      "img/moletom/moletom-nike-air-back.webp"
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "Moletom Nike",
+    "preco": 129.9,
+    "categoria": "moletom",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/moletom/moletom-nike.webp",
+      "img/moletom/moletom-nike-details.webp",
+      "img/moletom/moletom-nike-back.webp"
+    ]
+  },
+  {
+    "id": 51,
+    "nome": "Moletom Nike",
+    "preco": 129.9,
+    "categoria": "moletom",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/moletom/moletom-nike-2.webp",
+      "img/moletom/moletom-nike-2-details.webp",
+      "img/moletom/moletom-nike-2-back.webp"
+    ]
+  },
+  {
+    "id": 52,
+    "nome": "Kit Cuecas Puma",
+    "preco": 89.9,
+    "categoria": "cuecas",
+    "tamanho": ["M", "G"],
+    "imagens": ["img/cueca/kit-cuecas-puma.webp"]
+  },
+  {
+    "id": 53,
+    "nome": "Kit Cuecas Brooksfield",
+    "preco": 89.9,
+    "categoria": "cuecas",
+    "tamanho": ["G", "GG"],
+    "imagens": ["img/cueca/kit-cuecas-brooksfield.webp"]
+  },
+  {
+    "id": 54,
+    "nome": "Kit Cuecas Adidas",
+    "preco": 89.9,
+    "categoria": "cuecas",
+    "tamanho": ["M", "G", "GG"],
+    "imagens": ["img/cueca/kit-cuecas-adidas.webp"]
+  },
+  {
+    "id": 55,
+    "nome": "Adidas Importada",
+    "preco": 169.9,
+    "categoria": "oversized",
+    "tamanho": ["P"],
+    "imagens": [
+      "img/oversized/adidas-importada-blue.webp",
+      "img/oversized/adidas-importada-blue-details.webp"
+    ]
+  },
+  {
+    "id": 56,
+    "nome": "Adidas Importada",
+    "preco": 169.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/adidas-importada-red.webp",
+      "img/oversized/adidas-importada-red-details.webp"
+    ]
+  },
+  {
+    "id": 57,
+    "nome": "Bermuda Aveludada",
+    "preco": 119.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G", "GG"],
+    "imagens": [
+      "img/bermuda/bermuda-aveludada.webp",
+      "img/bermuda/bermuda-aveludada-black-details.webp",
+      "img/bermuda/bermuda-aveludada-details.webp"
+    ]
+  },
+  {
+    "id": 58,
+    "nome": "Bermuda Moletom Cinza Adidas",
+    "preco": 109.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/bermuda/bermuda-moletom-adidas-gray.webp",
+      "img/bermuda/bermuda-moletom-adidas-gray-details.webp"
+    ]
+  },
+  {
+    "id": 59,
+    "nome": "Bermuda Moletom Branca Adidas",
+    "preco": 109.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G", "GG"],
+    "imagens": [
+      "img/bermuda/bermuda-moletom-adidas-white.webp",
+      "img/bermuda/bermuda-moletom-adidas-white-details.webp"
+    ]
+  },
+  {
+    "id": 60,
+    "nome": "Bermuda Moletom Nike",
+    "preco": 109.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/bermuda/bermuda-moletom-nike-black.webp",
+      "img/bermuda/bermuda-moletom-nike-black-details.webp"
+    ]
+  },
+  {
+    "id": 61,
+    "nome": "Bermuda Moletom Nike",
+    "preco": 109.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/bermuda/bermuda-moletom-nike-white.webp",
+      "img/bermuda/bermuda-moletom-nike-white-details.webp"
+    ]
+  },
+  {
+    "id": 62,
+    "nome": "Oversized Balenciaga",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/oversized-balenciaga-red.webp"]
+  },
+  {
+    "id": 63,
+    "nome": "Bermuda Tactel Nike",
+    "preco": 74.9,
+    "categoria": "bermudas",
+    "tamanho": ["M"],
+    "imagens": ["img/bermuda/bermuda-tactel-nike-blue.webp"]
+  },
+  {
+    "id": 64,
+    "nome": "Bermuda Tactel Nike",
+    "preco": 74.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/bermuda/bermuda-tactel-nike-gray.webp",
+      "img/bermuda/bermuda-tactel-nike-gray-details.webp"
+    ]
+  },
+  {
+    "id": 65,
+    "nome": "Bermuda Tactel Nike",
+    "preco": 74.9,
+    "categoria": "bermudas",
+    "tamanho": ["G", "GG"],
+    "imagens": ["img/bermuda/bermuda-tactel-nike-black.webp"]
+  },
+  {
+    "id": 66,
+    "nome": "Bermuda Tactel Adidas",
+    "preco": 74.9,
+    "categoria": "bermudas",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/bermuda/bermuda-tactel-adidas-black.webp",
+      "img/bermuda/bermuda-tactel-adidas-black-details.webp"
+    ]
+  },
+  {
+    "id": 67,
+    "nome": "Bermuda Tactel Nike",
+    "preco": 74.9,
+    "categoria": "bermudas",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/bermuda/bermuda-tactel-nike-black-blue.webp",
+      "img/bermuda/bermuda-tactel-nike-black-blue-details.webp"
+    ]
+  },
+  {
+    "id": 68,
+    "nome": "Balenciaga Paris",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["G", "GG"],
+    "imagens": [
+      "img/oversized/balenciaga-red.webp",
+      "img/oversized/balenciaga-red-details.webp"
+    ]
+  },
+  {
+    "id": 69,
+    "nome": "Casa Blanca",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/casa-blanca-red.webp",
+      "img/oversized/casa-blanca-red-back.webp"
+    ]
+  },
+  {
+    "id": 70,
+    "nome": "Regata Machão",
+    "preco": 89.9,
+    "categoria": "regatas",
+    "tamanho": ["M"],
+    "imagens": ["img/regata/regata-machao-lebron.webp"]
+  },
+  {
+    "id": 71,
+    "nome": "Regata Casa Blanca",
+    "preco": 89.9,
+    "categoria": "regatas",
+    "tamanho": ["M"],
+    "imagens": ["img/regata/regata-casa-blanca.webp"]
+  },
+  {
+    "id": 72,
+    "nome": "Regata",
+    "preco": 89.9,
+    "categoria": "regatas",
+    "tamanho": ["M"],
+    "imagens": ["img/regata/regata-kobe.webp"]
+  },
+  {
+    "id": 73,
+    "nome": "Regata",
+    "preco": 89.9,
+    "categoria": "regatas",
+    "tamanho": ["M"],
+    "imagens": ["img/regata/regata-michael.webp"]
+  },
+  {
+    "id": 74,
+    "nome": "Regata",
+    "preco": 89.9,
+    "categoria": "regatas",
+    "tamanho": ["G"],
+    "imagens": ["img/regata/regata-casa-blanca-black.webp"]
+  },
+  {
+    "id": 75,
+    "nome": "Regata",
+    "preco": 89.9,
+    "categoria": "regatas",
+    "tamanho": ["M"],
+    "imagens": ["img/regata/regata-james.webp"]
+  },
+  {
+    "id": 76,
+    "nome": "Adidas Malha Chinesa",
+    "preco": 99.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/adidas-malha-chinesa.webp",
+      "img/oversized/adidas-malha-chinesa-details.webp"
+    ]
+  },
+  {
+    "id": 77,
+    "nome": "Nike Malha Chinesa",
+    "preco": 99.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/nike-malha-chinesa.webp",
+      "img/oversized/nike-malha-chinesa-back.webp"
+    ]
+  },
+  {
+    "id": 78,
+    "nome": "Casa Blanca",
+    "preco": 145.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/casa-blanca-white-lisa-back.webp"]
+  },
+  {
+    "id": 79,
+    "nome": "Casa Blanca Lisa",
+    "preco": 145.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": ["img/oversized/casa-blanca-white-lisa.webp"]
+  },
+  {
+    "id": 80,
+    "nome": "Diesel Importada",
+    "preco": 145.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": ["img/oversized/diesel-importada.webp"]
+  },
+  {
+    "id": 81,
+    "nome": "Casa Blanca",
+    "preco": 145.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": ["img/oversized/casa-blanca-white.webp"]
+  },
+  {
+    "id": 82,
+    "nome": "Casa Blanca",
+    "preco": 145.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "GG"],
+    "imagens": ["img/oversized/casa-blanca-black.webp"]
+  },
+  {
+    "id": 83,
+    "nome": "Casa Blanca",
+    "preco": 145.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": [
+      "img/oversized/casa-blanca-black-2.webp",
+      "img/oversized/casa-blanca-black-2-back.webp",
+      "img/oversized/casa-blanca-black-2-back-details.webp"
+    ]
+  },
+  {
+    "id": 84,
+    "nome": "Nike SB",
+    "preco": 99.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": [
+      "img/oversized/nike-sb-details.webp",
+      "img/oversized/nike-sb-back.webp",
+      "img/oversized/nike-sb-back-2.webp"
+    ]
+  },
+  {
+    "id": 85,
+    "nome": "Casa Blanca",
+    "preco": 99.9,
+    "categoria": "oversized",
+    "tamanho": ["P"],
+    "imagens": [
+      "img/oversized/casa-blanca-maison.webp",
+      "img/oversized/casa-blanca-maison-2.webp"
+    ]
+  },
+  {
+    "id": 86,
+    "nome": "Adidas Malha Chinesa",
+    "preco": 99.9,
+    "categoria": "oversized",
+    "tamanho": ["M", "G"],
+    "imagens": [
+      "img/oversized/adidas-malha-chinesa-black.webp",
+      "img/oversized/adidas-malha-chinesa-black-details.webp"
+    ]
+  },
+  {
+    "id": 87,
+    "nome": "Aoclothing Company",
+    "preco": 129.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/aoclothing-company.webp"]
+  },
+  {
+    "id": 88,
+    "nome": "Prada",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["P"],
+    "imagens": ["img/oversized/prada-milano.webp"]
+  },
+  {
+    "id": 89,
+    "nome": "Nike Air",
+    "preco": 89.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": [
+      "img/oversized/nike-air.webp",
+      "img/oversized/nike-air-details.webp"
+    ]
+  },
+  {
+    "id": 90,
+    "nome": "Nike",
+    "preco": 64.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": ["img/oversized/nike-performance.webp"]
+  },
+  {
+    "id": 91,
+    "nome": "Nike",
+    "preco": 64.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/nike-tee.webp"]
+  },
+  {
+    "id": 92,
+    "nome": "Nike",
+    "preco": 64.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": ["img/oversized/nike-jamming.webp"]
+  },
+  {
+    "id": 93,
+    "nome": "Nike",
+    "preco": 64.9,
+    "categoria": "oversized",
+    "tamanho": ["M"],
+    "imagens": ["img/oversized/nike-air-jordan.webp"]
+  },
+  {
+    "id": 94,
+    "nome": "Nike",
+    "preco": 64.9,
+    "categoria": "oversized",
+    "tamanho": ["G"],
+    "imagens": ["img/oversized/nike-running.webp"]
+  },
+  {
+    "id": 95,
+    "nome": "Nike",
+    "preco": 64.9,
+    "categoria": "oversized",
+    "tamanho": ["GG"],
+    "imagens": ["img/oversized/nike-sccp.webp"]
+  }
+]
